@@ -1,0 +1,41 @@
+.cell
+{
+    border:2px solid black;
+    height: 75px;
+    width: 75px;
+    cursor: pointer;
+    font-size: 50px;
+    text-align: center;
+    background-color: hsl(0, 0%, 95%);
+}
+.gamecontainer
+{
+    
+    
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    width: 225px;
+    margin: auto;
+    margin-bottom: 20px;
+    margin-top: 20vh;
+
+}
+.resetbtn{
+    background-color: #3E3E3E; /* Dark gray */
+color: #ffffff;
+padding:10px 15px;
+border-radius: 2rem;
+border:2px solid black;
+}
+.endcontainer
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+background: linear-gradient(135deg, #ffe29f, #ffa99f); /* Peach to light coral */
+}
